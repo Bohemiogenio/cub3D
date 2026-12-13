@@ -2,6 +2,8 @@
 
 # cub3D
 
+![cub3D running the demo map](docs/demo.gif)
+
 ## Description
 
 cub3D is a small first-person 3D maze explorer inspired by **Wolfenstein 3D** (id Software, 1992), the game that defined the FPS genre. The goal of the project is to learn and apply **ray-casting**: from a 2D grid map, the program casts one ray per screen column, finds the nearest wall with the DDA algorithm and draws a textured vertical stripe whose height depends on the distance to that wall. The result is a "realistic" 3D view rendered with the **MiniLibX** graphics library.
@@ -37,6 +39,7 @@ make re     # full rebuild
 ### Execution
 
 ```sh
+./cub3D src/maps/demo.cub   # open room with pillars (the GIF above)
 ./cub3D src/maps/test.cub
 ```
 
