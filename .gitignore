@@ -1,0 +1,8 @@
+*.o
+*.a
+*.d
+obj/
+build/
+/cub3D
+.vscode/
+.DS_Store
